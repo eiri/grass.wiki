@@ -1,6 +1,10 @@
 # Gollum test
 _This is a test page to check out an availability of custom Gollum modules on github wiki_
 
+## Math
+
+\\\(2^2\\\)
+
 ## Sequence diagram
 
 {{{{{{ blue-modern
